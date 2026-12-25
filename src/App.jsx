@@ -10,6 +10,7 @@ import Process from './components/Process';
 import Contact from './components/Contact';
 import Footer from './components/Footer';
 import CustomCursor from './components/CustomCursor';
+import Chatbot from './components/Chatbot';
 
 import AdminLogin from './pages/admin/AdminLogin';
 import AdminDashboard from './pages/admin/AdminDashboard';
@@ -308,6 +309,9 @@ export default function App() {
 
       {/* 4. Footer with Executive Gateway */}
       <Footer onOpenAdmin={handleOpenAdminPortal} />
+
+      {/* Floating Side Chatbot Assistant */}
+      <Chatbot />
 
       {/* ============================================================
           5. MODAL SYSTEM (Service, Project, Success, Admin Quick View)
